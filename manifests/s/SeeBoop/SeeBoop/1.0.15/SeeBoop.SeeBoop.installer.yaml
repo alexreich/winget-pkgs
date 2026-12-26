@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: SeeBoop.SeeBoop
+PackageVersion: 1.0.15
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/alexreich/SeeBoop-releases/releases/download/v1.0.15/SeeBoop-Setup-1.0.15.exe
+  InstallerSha256: C3663B6C265699D987079C598AB2E79E49A17331A74DF74531A2982BEEB46B5A
+ManifestType: installer
+ManifestVersion: 1.12.0
